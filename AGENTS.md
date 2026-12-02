@@ -1,0 +1,101 @@
+# AGENTS.md — V64 Digital Architecture & Design Constitution
+
+<!-- LOVABLE:BEGIN -->
+
+> [!IMPORTANT]
+> This project is connected to Lovable. Avoid rewriting published git history — force pushing, rebasing, amending or squashing commits that are already pushed rewrites history on Lovable's side and can lose project history.
+
+<!-- LOVABLE:END -->
+
+This file is the design and engineering authority for the V64 Digital portfolio at `https://portfolio.v64digital.com/`. Product truth lives in `PRODUCT.md`; canonical copy and data live in `src/content/portfolio.ts`.
+
+---
+
+## 0. Operating protocol
+
+1. **One task, one target.** State the target files and the single goal, then keep everything else out of scope.
+2. **Read narrowly.** Read the target file and its direct imports. Generated files (`src/routeTree.gen.ts`) are not edited by hand.
+3. **Do not invent facts.** Every name, role, project, URL, metric and contact detail must come from `PRODUCT.md` or `src/content/portfolio.ts`.
+4. **Edit in one pass.** Plan the full change, write it, then verify. No incremental screenshot-tweak loops.
+5. **The owner runs commands.** The assistant does not run `npm`, `npx`, builds or tests unless the owner explicitly asks. The owner runs `npx tsc --noEmit` and `npm test` before deploying.
+
+---
+
+## 1. Canonical content
+
+- Developer: **V64 Digital — Mr Damilare**
+- Role: **Senior Web Developer**
+- Location: **Nigeria** (Esa-Oke, Osun State); timezone **Africa/Lagos, WAT, UTC+1**
+- Contact: `info@v64digital.com`, `+2348071038973`, `@v64digital`, `github.com/V64digital`, Facebook `@v64digital`
+- Network: `https://v64digital.com`
+- Education: Civil Engineering — ND, National Diploma, Osun State College of Technology
+- Proof: nine live service websites; 6+ years building for the web
+- Projects: Tiling, Roofing, Electrical, Plumbing, Landscape, Cleaning, Catering, Carpenters, Builders
+- Landscape URL spelling (`lanscape.v64digital.com`) is intentional and must be preserved.
+- CV: `/Mr-Damilare-Cv.pdf`
+- Chatbot knowledge: `src/data/jarvisKnowledge.js`, last updated `2026-11-28`.
+
+No other biography, location, school, award, certificate or project set is part of this product.
+
+---
+
+## 2. Architecture
+
+- TanStack Start + React 19 + Vite, server-rendered through Nitro.
+- Nitro preset for production: `node-server` (`vite.config.ts` + `nitro.config.ts`). The Node entry is `.output/server/index.mjs`.
+- Static files are inlined into the server bundle with `serveStatic: "inline"` so Hostinger cannot break CSS/JS by moving or hiding `public/`. Keep `server/` and `public/` together in the upload anyway.
+- `src/content/portfolio.ts` is the single source for site copy. `src/data/jarvisKnowledge.js` is the single source for Jarvis facts.
+- Section components live in `src/components/site/`. Reusable UI lives in `src/components/ui/`.
+- `/design-system` is a standalone route and must stay in sync with the tokens and components actually used.
+- SSR-safe: server-rendered markup must not depend on `useTheme()`. Theme-specific visuals resolve in CSS from the `dark` class set by the head script.
+
+---
+
+## 3. Design laws
+
+1. Calm, high-craft surfaces: monochrome tokens, one restrained gold accent, flat layered panels and 1px hairlines.
+2. Use the existing CSS variables and utility classes in `src/styles.css`; do not invent ad-hoc colours or shadows.
+3. Text is solid token colour. No gradient type, neon glows, rainbow shaders, particles or typewriter loops.
+4. Use `lucide-react` or established brand marks. No emoji icons.
+5. Data rows and ledgers stay flat; floating cards may use the iOS elevation scale (`--elev-1..3`).
+6. Touch targets are at least 44px on phones. Reflow cleanly at 375, 768, 1024 and 1440+px.
+7. Tech logos may use real brand colours on the icon and a faint hover tint only; never on body text or glows.
+8. Imagery is local under `public/` or imported from `src/assets/`. The V64 photo and V64 Digital mark are the identity assets. No external hotlinking.
+
+---
+
+## 4. Motion
+
+- CSS transitions for hover, press and colour; CSS keyframes for first-paint entrances; `IntersectionObserver` plus CSS for scroll reveals.
+- Framer Motion is reserved for springs, layout animation and pointer-following effects.
+- Animate `transform`, `opacity` and `filter: blur()` only. Never `transition: all`.
+- Use the curves in `styles.css`: `--ease-out` for entrances/UI, `--ease-in-out` for on-screen movement, `--ease-drawer` for sheets.
+- Reduced motion keeps opacity fades and drops movement and blur.
+
+---
+
+## 5. Verification and deployment
+
+- Owner verification before release: `npx tsc --noEmit`, then `npm test`.
+- Production build (PowerShell): `npm run build`. The preset and `serveStatic: "inline"` are pinned in `vite.config.ts` and `nitro.config.ts`.
+- `postbuild` writes `.output/package.json` with `start: node server/index.mjs`; upload the full `.output` directory:
+
+```text
+.output/
+├── package.json        ← generated by postbuild
+├── server/
+│   ├── index.mjs
+│   └── package.json
+└── public/             ← still uploaded; assets are also inlined into the server
+    ├── assets/
+    ├── images/
+    ├── logos/
+    ├── projects/
+    ├── Mr-Damilare-Cv.pdf
+    ├── favicon.ico
+    └── robots.txt
+```
+
+- In hPanel, use **Node.js** with Node 22.x, application root `.output`, startup file `server/index.mjs` (or `npm start`), `NODE_ENV=production`, and the `PORT` supplied by hPanel.
+- Static files are embedded in the server bundle, so CSS/JS/images no longer depend on the deployed `public/` path being readable.
+- After uploading, restart the app and confirm `/robots.txt` and `/assets/*.css` return 200 before blaming rendering code. A 500 means the old build is still deployed.

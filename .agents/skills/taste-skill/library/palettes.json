@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "white-link-blue",
+    "name": "Sheet and biro",
+    "tags": ["light-neutral", "mono-accent"],
+    "bg": "#ffffff",
+    "surface": "#edf3f9",
+    "ink": "#09254a",
+    "muted": "#66788d",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#09254a",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "White holds the whole page with black type, one grey for secondary lines and a pale grey step for tiles and inputs; the footer may invert to black. Blue is the colour of text links and the one button, and nothing else is tinted.",
+    "seenIn": ["opl-shawn-golden", "opl-lovably", "aww-bleibtgleich26"]
+  },
+  {
+    "id": "cool-white-slate",
+    "name": "Frost and slate",
+    "tags": ["light-neutral"],
+    "bg": "#f5f9fd",
+    "surface": "#edf3f9",
+    "ink": "#24364a",
+    "muted": "#66788d",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "note": "Cool white and one paler blue-grey step hold everything, with type in dark slate instead of black. Teal appears once per screen at most, as the primary button or one small detail beside the product photograph.",
+    "seenIn": ["opl-aevion", "aww-cominvi"]
+  },
+  {
+    "id": "rose-grey-green",
+    "name": "Rose grey, green",
+    "tags": ["light-neutral"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#24364a",
+    "accentInk": "#ffffff",
+    "note": "A single rosy grey covers the page from top to bottom with brown-black text and grey secondary lines; images are kept greyscale. Green appears only on the current-page link and on one button in the footer.",
+    "seenIn": ["opl-the-queue"]
+  },
+  {
+    "id": "paper-grey-brass",
+    "name": "Newsprint and brass",
+    "tags": ["light-neutral"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#dbe6f1"
+      }
+    ],
+    "note": "Warm paper grey with near-black type holds the upper page, then whole sections flip to near-black with paper-grey type; no section is tinted. Brass yellow marks one small detail per screen, such as the button or a single word.",
+    "seenIn": ["aww-monolog"]
+  },
+  {
+    "id": "stone-blueprint",
+    "name": "Stone and blueprint",
+    "tags": ["light-neutral"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "note": "Stone paper carries the whole page with near-black and grey text. One image at a time is printed in the accent blue as its only ink, and the same blue fills the single button.",
+    "seenIn": ["opl-compile"]
+  },
+  {
+    "id": "white-navy-tab",
+    "name": "Navy on white",
+    "tags": ["light-neutral", "photographic-neutral"],
+    "bg": "#ffffff",
+    "surface": "#edf3f9",
+    "ink": "#24364a",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#24364a",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#24364a"
+      }
+    ],
+    "note": "Pure white pages with navy type sit between full-bleed photographs, opening on near-black and closing on a warm grey footer. Tangerine is one small tab or button, never larger than a thumbnail.",
+    "seenIn": ["aww-white-desert", "aww-realevate"]
+  },
+  {
+    "id": "three-stones",
+    "name": "Three stones",
+    "tags": ["light-neutral", "photographic-neutral"],
+    "bg": "#edf3f9",
+    "surface": "#dbe6f1",
+    "ink": "#24364a",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#24364a"
+      }
+    ],
+    "note": "Three close stone tones share the interface: the lightest for the page, the middle one for panels, the darkest for a single band, all with charcoal type. Saturated colour is left to the photographs and their backdrops; the grey-green fills the button only.",
+    "seenIn": ["aww-noho", "aww-vero-new-york"]
+  },
+  {
+    "id": "putty-black-teal",
+    "name": "Putty and black",
+    "tags": ["light-neutral", "photographic-neutral"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#09254a",
+    "muted": "#24364a",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "note": "Warm putty covers the page and pure black handles all type and the main shapes. The only tint in the interface is teal, used for the one button or a single marker placed near the photographs.",
+    "seenIn": ["aww-colonia-zacamil", "opl-archiv"]
+  },
+  {
+    "id": "moss-sand",
+    "name": "Sand and moss",
+    "tags": ["light-neutral", "earth"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#24364a",
+    "accent": "#24364a",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#24364a",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "Sand grey holds the page with charcoal type, and one deep leaf-green band may close it. Moss green is reserved for buttons; brighter greens and blues arrive only through photographs.",
+    "seenIn": ["opl-vestris", "aww-izanami"]
+  },
+  {
+    "id": "green-mat-chocolate",
+    "name": "Bone, green, chocolate",
+    "tags": ["light-neutral", "earth"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#24364a",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#24364a",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "Bone ground with chocolate-brown text takes most of the page. The green is spent on one large flat block, about a third of a screen, and on the button; all other colour comes from photographs.",
+    "seenIn": ["opl-davesocozy", "opl-mat"]
+  },
+  {
+    "id": "lunar-grey-bronze",
+    "name": "Lunar and bronze",
+    "tags": ["dark-neutral"],
+    "bg": "#09254a",
+    "surface": "#0b1b2b",
+    "ink": "#edf3f9",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#09254a",
+    "note": "Soft black holds the page with panels one step lighter, white text and grey secondary lines, so photographs supply all the colour. Muted bronze goes on small markers and the one button only.",
+    "seenIn": ["aww-21-hrs-on-the-moon", "opl-dialkit", "opl-lorenzo-bocchi-photography"]
+  },
+  {
+    "id": "blue-black-cornflower",
+    "name": "Night and cornflower",
+    "tags": ["dark-neutral"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#edf3f9",
+    "muted": "#66788d",
+    "accent": "#38bdf8",
+    "accentInk": "#0b1b2b",
+    "note": "Blue-black ground and slate panels with silver-white text fill the page; no section changes colour. Cornflower blue marks the buttons and at most one word in a heading.",
+    "seenIn": ["opl-viewport-2", "aww-moto-finance", "opl-rafael-derolez-2026"]
+  },
+  {
+    "id": "green-black-bone",
+    "name": "Green-black and bone",
+    "tags": ["dark-neutral", "earth"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#dbe6f1",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "note": "Bone type on green-black from top to bottom, with panels and drawn details barely lighter than the ground so photographs supply the colour. Pale jade is for the booking or contact button alone.",
+    "seenIn": ["opl-kereliott", "aww-lama-lama-2"]
+  },
+  {
+    "id": "black-crimson",
+    "name": "Black and crimson",
+    "tags": ["dark-neutral", "mono-accent"],
+    "bg": "#09254a",
+    "surface": "#0b1b2b",
+    "ink": "#edf3f9",
+    "muted": "#66788d",
+    "accent": "#24364a",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#edf3f9",
+        "ink": "#09254a"
+      }
+    ],
+    "note": "Black with off-white text and mid-grey texture takes nearly the whole page, and the last sections may invert to off-white with black type. Deep crimson is scattered sparingly: a few characters in a heading, a slider fill, the one button.",
+    "seenIn": ["opl-textmode-overlay"]
+  },
+  {
+    "id": "forest-pale-lime",
+    "name": "Forest and lime",
+    "tags": ["dark-neutral", "earth"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#ffffff",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#ffffff",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Forest green, black and white sections alternate, with forest green holding the most; photographs stay in moss greens and stone browns. Pale lime sits on small squares only, such as arrow buttons and the closing wordmark.",
+    "seenIn": ["aww-alethia"]
+  },
+  {
+    "id": "charcoal-room-sage",
+    "name": "Charcoal and sage",
+    "tags": ["dark-neutral", "photographic-neutral"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#edf3f9",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Charcoal holds the page with off-white text, and one section may flip to a pale concrete tone with dark text. Colour comes from the photographs; grey sage is used for the single button and the active state of a control.",
+    "seenIn": ["opl-transport", "opl-amanda-guo-design"]
+  },
+  {
+    "id": "warm-black-gold",
+    "name": "Warm black, gold",
+    "tags": ["dark-neutral", "photographic-neutral"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#ffffff",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "note": "Warm near-black fills the page and photographs sit bright against it, with pure white small type; panels warm to a brown-black. Gold is for one text link or small button per screen, never a field.",
+    "seenIn": ["aww-cipher", "opl-hebbia"]
+  },
+  {
+    "id": "graphite-safety-orange",
+    "name": "Graphite and orange",
+    "tags": ["mono-accent", "dark-neutral"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#edf3f9",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#edf3f9",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Graphite and cool light-grey sections alternate, graphite taking about two thirds, and photographs are desaturated so nothing competes. Safety orange marks the buttons, one thick solid bar across the top of the page and the highlighted item in a list or chart.",
+    "seenIn": ["aww-sstr-friction-reduction", "aww-boc-studio", "aww-dragonfly-redux"]
+  },
+  {
+    "id": "soot-pale-lime",
+    "name": "Soot and lime",
+    "tags": ["mono-accent", "dark-neutral"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#ffffff",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#ffffff",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "A soot-black opening and close bracket white middle sections, all in black, white and grey. Pale lime is the single action colour: every button, and at most one headline set in it on the dark ground.",
+    "seenIn": ["opl-builders-table", "aww-made-with-gsap-1", "aww-hilden-kaira"]
+  },
+  {
+    "id": "plum-black-pink",
+    "name": "Plum-black and pink",
+    "tags": ["mono-accent", "dark-neutral"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#ffffff",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#24364a",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#ffffff",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Near-black and plum at the top and bottom bracket a white middle with navy-black text. Hot pink is reserved for primary buttons, bars in charts and map markers; it never fills a section.",
+    "seenIn": ["aww-cerebrium"]
+  },
+  {
+    "id": "white-signal-red",
+    "name": "Signal red, white",
+    "tags": ["mono-accent"],
+    "bg": "#ffffff",
+    "surface": "#edf3f9",
+    "ink": "#09254a",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "White ground, black text and paper grey for filled panels, with one full black band allowed. Signal red is the only colour in the interface: one word in a headline, a few solid blocks, or the button.",
+    "seenIn": ["opl-rsquad", "aww-serotoninn", "opl-estacion-venenta"]
+  },
+  {
+    "id": "white-mint-tiles",
+    "name": "Greys and mint",
+    "tags": ["mono-accent"],
+    "bg": "#ffffff",
+    "surface": "#edf3f9",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "White, near-black and two greys fill a board of flat tiles. Mint floods a few whole tiles (one statement, one figure, the closing call to action) and appears nowhere else.",
+    "seenIn": ["aww-aspen-search"]
+  },
+  {
+    "id": "cool-grey-cobalt",
+    "name": "Cool grey, cobalt",
+    "tags": ["mono-accent"],
+    "bg": "#edf3f9",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#174a8b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "Cool pale grey holds the page with near-black type and nothing else tinted. Cobalt starts as the button and one highlighted sentence, takes one whole section as a flat field with white text, then returns as a single button block.",
+    "seenIn": ["opl-vessa", "opl-specia1ne", "opl-brikkenco"]
+  },
+  {
+    "id": "offwhite-bottle-yellow",
+    "name": "Bottle ink, yellow",
+    "tags": ["mono-accent"],
+    "bg": "#f5f9fd",
+    "surface": "#edf3f9",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Off-white ground with all type in a near-black bottle green instead of black. Yellow is the only saturated note: the button or one small object on most screens, and one later section that turns fully yellow.",
+    "seenIn": ["aww-leo-parpeix-portfolio-2026", "opl-wild-as"]
+  },
+  {
+    "id": "teal-on-paper",
+    "name": "Teal on paper",
+    "tags": ["two-tone"],
+    "bg": "#f5f9fd",
+    "surface": "#edf3f9",
+    "ink": "#0f3568",
+    "muted": "#174a8b",
+    "accent": "#0f3568",
+    "accentInk": "#f5f9fd",
+    "fields": [
+      {
+        "bg": "#0f3568",
+        "ink": "#f5f9fd"
+      }
+    ],
+    "note": "Cool white paper and a single teal used for every word, shape and button, with no black anywhere. The accent is that same teal filled solid, for the button and for one inverted band with paper-coloured type.",
+    "seenIn": ["opl-le-petit-bleu"]
+  },
+  {
+    "id": "navy-pink",
+    "name": "Navy and pink",
+    "tags": ["two-tone", "single-field"],
+    "bg": "#0b1b2b",
+    "surface": "#24364a",
+    "ink": "#dbe6f1",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "note": "One navy field runs the entire page. Pink does everything else, from the name and headings to body text, and fills one solid button.",
+    "seenIn": ["aww-trevor-noah"]
+  },
+  {
+    "id": "blush-aubergine",
+    "name": "Blush and aubergine",
+    "tags": ["two-tone"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#0b1b2b",
+    "accentInk": "#dbe6f1",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#dbe6f1"
+      }
+    ],
+    "note": "Blush pink and dark aubergine alternate as full fields and serve as each other's text colour, in roughly equal shares. There is no third colour: the button is a solid block of whichever of the two is not the ground.",
+    "seenIn": ["aww-house-of-honey-1", "opl-sarah-matt-wedding"]
+  },
+  {
+    "id": "cobalt-on-sand",
+    "name": "Cobalt on sand",
+    "tags": ["two-tone"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#174a8b",
+    "muted": "#174a8b",
+    "accent": "#174a8b",
+    "accentInk": "#dbe6f1",
+    "note": "Sand paper and one cobalt do everything: text, drawings and solid shapes are all the same blue. The button is a cobalt block with sand-coloured type, and no black or second hue is used.",
+    "seenIn": ["aww-illoca"]
+  },
+  {
+    "id": "oxblood-grey",
+    "name": "Oxblood and grey",
+    "tags": ["two-tone"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#24364a",
+    "muted": "#66788d",
+    "accent": "#24364a",
+    "accentInk": "#dbe6f1",
+    "fields": [
+      {
+        "bg": "#24364a",
+        "ink": "#dbe6f1"
+      }
+    ],
+    "note": "Deep red text on grey paper holds most of the page, then pale grey text on a solid red field takes one long section and the footer. Photographs are desaturated so nothing breaks the pair, and the button is a solid red block.",
+    "seenIn": ["opl-belgrade-architecture"]
+  },
+  {
+    "id": "olive-on-bone",
+    "name": "Olive on bone",
+    "tags": ["two-tone", "earth"],
+    "bg": "#edf3f9",
+    "surface": "#dbe6f1",
+    "ink": "#24364a",
+    "muted": "#24364a",
+    "accent": "#24364a",
+    "accentInk": "#edf3f9",
+    "fields": [
+      {
+        "bg": "#24364a",
+        "ink": "#edf3f9"
+      }
+    ],
+    "note": "A bone page with every word, large or small, in one olive green; the footer inverts to a solid olive field with bone text. Photography supplies all other colour, and the button is the same olive, filled.",
+    "seenIn": ["aww-tengile-malamala-collection"]
+  },
+  {
+    "id": "burgundy-bubblegum",
+    "name": "Burgundy and bubblegum",
+    "tags": ["two-tone"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#dbe6f1",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "note": "Deep burgundy is the ground for the whole page and bubblegum pink sets every word on it. The button and the active state of a control are solid pink with burgundy type; product photographs supply any other colour.",
+    "seenIn": ["opl-madie"]
+  },
+  {
+    "id": "bottle-green-gold",
+    "name": "Bottle green, gold",
+    "tags": ["two-tone", "earth"],
+    "bg": "#0b1b2b",
+    "surface": "#24364a",
+    "ink": "#dbe6f1",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "note": "Bottle green covers the page and warm gold sets all the type, with panels one step lighter than the ground. The button is solid gold with green text, and photographs are kept dark and warm so the pair is not disturbed.",
+    "seenIn": ["aww-lacoste-ace-breaker"]
+  },
+  {
+    "id": "cobalt-field",
+    "name": "Cobalt field",
+    "tags": ["single-field"],
+    "bg": "#174a8b",
+    "surface": "#174a8b",
+    "ink": "#ffffff",
+    "muted": "#dbe6f1",
+    "accent": "#dbe6f1",
+    "accentInk": "#09254a",
+    "note": "One electric cobalt fills everything, with white and pale-blue type; photographs are tinted into blue monotone or kept as small thumbnails. A single yellow dot or button is the only other colour on the page.",
+    "seenIn": ["opl-george-wood", "aww-studio-k95-3"]
+  },
+  {
+    "id": "mustard-field",
+    "name": "Mustard and black",
+    "tags": ["single-field"],
+    "bg": "#66788d",
+    "surface": "#66788d",
+    "ink": "#0b1b2b",
+    "muted": "#24364a",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "note": "One warm mustard field for the whole page with black ink only. Royal blue is the single interruption, kept to a sliver along one edge or one small button.",
+    "seenIn": ["opl-beige-force"]
+  },
+  {
+    "id": "carmine-field",
+    "name": "Carmine field",
+    "tags": ["single-field"],
+    "bg": "#24364a",
+    "surface": "#24364a",
+    "ink": "#ffffff",
+    "muted": "#dbe6f1",
+    "accent": "#edf3f9",
+    "accentInk": "#24364a",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "A deep red field bookends or fills the page, with white type and pale pink secondary lines; work shown in between sits on flat charcoal so it keeps its own colours. The button is a pale pink block with red type.",
+    "seenIn": ["opl-marina-rachello", "opl-belgrade-architecture"]
+  },
+  {
+    "id": "pink-field-lime",
+    "name": "Bubblegum and lime",
+    "tags": ["single-field"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#09254a",
+    "muted": "#24364a",
+    "accent": "#66788d",
+    "accentInk": "#09254a",
+    "fields": [
+      {
+        "bg": "#09254a",
+        "ink": "#dbe6f1"
+      }
+    ],
+    "note": "A flat bubblegum pink field with black type from top to bottom. Fluorescent lime is the action colour only: the menu button, one highlighter swipe behind a word and the main button.",
+    "seenIn": ["opl-nodeck", "aww-decathlon-yestalgia"]
+  },
+  {
+    "id": "sky-field-navy",
+    "name": "Sky and navy",
+    "tags": ["single-field"],
+    "bg": "#38bdf8",
+    "surface": "#38bdf8",
+    "ink": "#0b1b2b",
+    "muted": "#0f3568",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#ffffff",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "Sky blue sits behind everything, white cards lie on top of it, and navy handles all text and the footer. Orange is for buttons and one highlighted word, so orange against blue is the single clash on the page.",
+    "seenIn": ["opl-ohhmydesign", "opl-anidachi"]
+  },
+  {
+    "id": "orange-field-black",
+    "name": "Orange and black",
+    "tags": ["single-field", "two-tone"],
+    "bg": "#66788d",
+    "surface": "#66788d",
+    "ink": "#0b1b2b",
+    "muted": "#0b1b2b",
+    "accent": "#0b1b2b",
+    "accentInk": "#66788d",
+    "fields": [
+      {
+        "bg": "#ffffff",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Hot orange is the page: one flat field with blue-black type, flipping at a hard horizontal seam to a white section when the content needs a rest. The button is a solid block of the same blue-black with orange text, and every other colour comes from the objects shown.",
+    "seenIn": ["opl-postaway", "opl-the-new-industrials"]
+  },
+  {
+    "id": "tobacco-olive",
+    "name": "Tobacco and olive",
+    "tags": ["single-field", "earth"],
+    "bg": "#0b1b2b",
+    "surface": "#24364a",
+    "ink": "#dbe6f1",
+    "muted": "#66788d",
+    "accent": "#24364a",
+    "accentInk": "#dbe6f1",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#24364a",
+        "ink": "#dbe6f1"
+      }
+    ],
+    "note": "Tobacco brown fills the page with bone type, and photographs stay in browns and ochre. One olive block holds the main text or the button, and a single ochre band may break the brown once.",
+    "seenIn": ["aww-the-tuscan-journey-begins"]
+  },
+  {
+    "id": "poster-chapters",
+    "name": "Poster chapters",
+    "tags": ["flat-loud"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#dbe6f1"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Each chapter takes one flat field in turn (coral red, near-black, bone, green, yellow) with black or bone type and no tints between them. Green doubles as the accent for the one button when the ground is bone or black.",
+    "seenIn": ["aww-pp-neue-montreal"]
+  },
+  {
+    "id": "blue-red-black",
+    "name": "Blue, red, black",
+    "tags": ["flat-loud"],
+    "bg": "#ffffff",
+    "surface": "#edf3f9",
+    "ink": "#09254a",
+    "muted": "#66788d",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#174a8b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#09254a",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#09254a",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "Three flat poster colours each own whole sections: electric blue, red-orange and black, with white for the areas that show the product. No tints sit between them, and blue is the button colour on white.",
+    "seenIn": ["opl-juggle"]
+  },
+  {
+    "id": "charcoal-primaries",
+    "name": "Charcoal and primaries",
+    "tags": ["flat-loud"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#ffffff",
+    "muted": "#66788d",
+    "accent": "#174a8b",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#174a8b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#174a8b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      }
+    ],
+    "note": "A charcoal ground holds flat poster primaries assigned to whole panels: red, blue, teal green and yellow, each placed against a different one. Type is white, or black on yellow; teal green is the button colour on charcoal.",
+    "seenIn": ["aww-mosbys-files"]
+  },
+  {
+    "id": "ultramarine-yellow",
+    "name": "Ultramarine and yellow",
+    "tags": ["flat-loud"],
+    "bg": "#174a8b",
+    "surface": "#174a8b",
+    "ink": "#ffffff",
+    "muted": "#dbe6f1",
+    "accent": "#66788d",
+    "accentInk": "#09254a",
+    "fields": [
+      {
+        "bg": "#174a8b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Each section is one flat field in sequence: ultramarine, black, yellow, then ultramarine again, with white type on blue and black, and black type on yellow. Green is the only small accent and never grows larger than a button.",
+    "seenIn": ["aww-warm-fuzzy", "aww-px-push"]
+  },
+  {
+    "id": "candy-chapters",
+    "name": "Candy chapters",
+    "tags": ["flat-loud"],
+    "bg": "#dbe6f1",
+    "surface": "#66788d",
+    "ink": "#09254a",
+    "muted": "#24364a",
+    "accent": "#66788d",
+    "accentInk": "#09254a",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#ffffff",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#09254a"
+      }
+    ],
+    "note": "Each section owns one flat candy colour: yellow first, then white, pink, cyan and orange, with all type in black. Magenta is kept for buttons alone.",
+    "seenIn": ["aww-aardvark-book-club"]
+  },
+  {
+    "id": "orange-sky-lime",
+    "name": "Orange, sky, lime",
+    "tags": ["flat-loud"],
+    "bg": "#66788d",
+    "surface": "#66788d",
+    "ink": "#09254a",
+    "muted": "#24364a",
+    "accent": "#66788d",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#38bdf8",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#edf3f9"
+      }
+    ],
+    "note": "The page ground changes as you read: orange first, then sky blue, then acid lime at the end, with one near-black band between; type stays black on all three colours. Crimson is one small button per field.",
+    "seenIn": ["opl-the-new-industrials", "opl-anidachi"]
+  },
+  {
+    "id": "post-red-mustard",
+    "name": "Post red, mustard",
+    "tags": ["flat-loud"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#24364a",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#ffffff"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Post red and bone alternate as full section fields, with red holding the opening and the close. Mustard, slate blue and maroon are kept for whole card frames, and slate blue also fills the one button.",
+    "seenIn": ["opl-locker-land"]
+  },
+  {
+    "id": "mint-orange-grey",
+    "name": "Grey, mint, orange",
+    "tags": ["flat-loud"],
+    "bg": "#ffffff",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "Black on white to start, then whole sections flood with flat mid-grey, acid mint and orange in turn. Photographs inside a flooded section are shown in black-and-white, and mint is also the button colour on white and black.",
+    "seenIn": ["aww-paul-kalkbrenner"]
+  },
+  {
+    "id": "report-blocks",
+    "name": "Report blocks",
+    "tags": ["flat-loud"],
+    "bg": "#ffffff",
+    "surface": "#f5f9fd",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#0b1b2b",
+        "ink": "#edf3f9"
+      }
+    ],
+    "note": "A white base with flat blocks of orange, sage, acid yellow and black assigned to whole modules: figure tiles, quote panels and chapter bands. Text is black on every colour and off-white on black, and orange is also the button colour.",
+    "seenIn": ["aww-ai-in-design-report-2026"]
+  },
+  {
+    "id": "card-pastels",
+    "name": "Card pastels",
+    "tags": ["pastel-fields"],
+    "bg": "#f5f9fd",
+    "surface": "#edf3f9",
+    "ink": "#0b1b2b",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#38bdf8",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Neutral paper ground and black type, with each card or tile given its own flat pastel (periwinkle, lime, amber or cyan), never two alike side by side. Magenta is reserved for the logo, the email address and text links.",
+    "seenIn": ["opl-medium-rare"]
+  },
+  {
+    "id": "mint-pink-accounts",
+    "name": "Mint and pink",
+    "tags": ["pastel-fields"],
+    "bg": "#f5f9fd",
+    "surface": "#edf3f9",
+    "ink": "#09254a",
+    "muted": "#66788d",
+    "accent": "#24364a",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#ffffff",
+        "ink": "#09254a"
+      }
+    ],
+    "note": "Near-white base with black type; mint and pink are the only two colours and each stands for one side of the product. They first appear as small circles, then as full-screen section fields, and deep green is used only for the button.",
+    "seenIn": ["opl-tara"]
+  },
+  {
+    "id": "swap-pastels",
+    "name": "Swapping pastels",
+    "tags": ["pastel-fields"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#24364a",
+    "accent": "#0f3568",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "One flat pastel is the whole background and it swaps per project or chapter: periwinkle, pink, sand, sage, peach. Type and one solid box stay near-black on all five, and dark teal is only for the button.",
+    "seenIn": ["opl-belen-jones"]
+  },
+  {
+    "id": "blush-sage-slate",
+    "name": "Blush, sage, slate",
+    "tags": ["pastel-fields", "earth"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#24364a",
+    "accent": "#24364a",
+    "accentInk": "#dbe6f1",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#24364a",
+        "ink": "#dbe6f1"
+      }
+    ],
+    "note": "Slate blue-grey, sage and blush share the page as soft flat blocks, one per chapter or menu tile, with dark type; one deep olive block anchors the close with pale type. Olive is also the button colour, and photographs of sea and sky do the rest.",
+    "seenIn": ["aww-seasats", "opl-nia-creative"]
+  },
+  {
+    "id": "candy-on-black",
+    "name": "Candy on black",
+    "tags": ["pastel-fields"],
+    "bg": "#0b1b2b",
+    "surface": "#0b1b2b",
+    "ink": "#ffffff",
+    "muted": "#66788d",
+    "accent": "#dbe6f1",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Black ground and dark photographs take nearly all of the surface. The only flat colour is a solid block behind each title, which takes a new candy pastel per project (mint, cyan, lemon, orange, cornflower); cyan is the default for the button.",
+    "seenIn": ["aww-glitch-grit"]
+  },
+  {
+    "id": "sky-sand",
+    "name": "Sky and sand",
+    "tags": ["pastel-fields"],
+    "bg": "#dbe6f1",
+    "surface": "#dbe6f1",
+    "ink": "#09254a",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#dbe6f1",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#66788d",
+        "ink": "#09254a"
+      },
+      {
+        "bg": "#09254a",
+        "ink": "#edf3f9"
+      }
+    ],
+    "note": "Sky blue and sand yellow are the constant ground, each holding whole sections, with black text throughout. Saturated colour arrives only as small solid objects, and magenta is kept for the contact card and its button.",
+    "seenIn": ["opl-applied-imagination"]
+  },
+  {
+    "id": "studio-grey",
+    "name": "Studio grey",
+    "tags": ["photographic-neutral"],
+    "bg": "#66788d",
+    "surface": "#dbe6f1",
+    "ink": "#0b1b2b",
+    "muted": "#24364a",
+    "accent": "#24364a",
+    "accentInk": "#ffffff",
+    "fields": [
+      {
+        "bg": "#0b1b2b",
+        "ink": "#ffffff"
+      }
+    ],
+    "note": "One mid grey serves as both page and studio backdrop, so the photographed object seems to stand on the page itself; type is black and one black band comes late. Colour comes only from the product, and racing green is for the single button.",
+    "seenIn": ["aww-longbow", "aww-l-i-s-a"]
+  },
+  {
+    "id": "walnut-tan",
+    "name": "Walnut and tan",
+    "tags": ["photographic-neutral", "earth"],
+    "bg": "#0b1b2b",
+    "surface": "#24364a",
+    "ink": "#dbe6f1",
+    "muted": "#66788d",
+    "accent": "#66788d",
+    "accentInk": "#0b1b2b",
+    "fields": [
+      {
+        "bg": "#66788d",
+        "ink": "#0b1b2b"
+      }
+    ],
+    "note": "Dark walnut holds the opening and the close with bone type, and the middle of the page may turn to flat tan around honey-lit photographs. There is no bright accent: tan is the fill for the one button on walnut.",
+    "seenIn": ["opl-the-deep-end"]
+  }
+]
