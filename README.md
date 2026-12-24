@@ -1,4 +1,4 @@
-# V64 Digital Portfolio — Mr Damilare
+﻿# V64 Digital Portfolio â€” Mr Damilare
 
 <p align="center">
   <a href="https://portfolio.v64digital.com/">
@@ -11,17 +11,17 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.v64digital.com/">Portfolio</a> ·
-  <a href="https://v64digital.com/">V64 Digital</a> ·
-  <a href="https://github.com/V64digital">GitHub</a> ·
-  <a href="https://t.me/v64digital">Telegram</a> ·
-  <a href="https://www.facebook.com/v64digital">Facebook</a> ·
+  <a href="https://portfolio.v64digital.com/">Portfolio</a> Â·
+  <a href="https://v64digital.com/">V64 Digital</a> Â·
+  <a href="https://github.com/V64digital">GitHub</a> Â·
+  <a href="https://t.me/v64digital">Telegram</a> Â·
+  <a href="https://www.facebook.com/v64digital">Facebook</a> Â·
   <a href="https://portfolio.v64digital.com/Mr-Damilare-Cv.pdf">CV</a>
 </p>
 
 ## Product snapshot
 
-**V64 Digital — Mr Damilare** is a senior web developer in Nigeria. This portfolio presents a production-ready, server-rendered body of work: nine live V64digital service websites, detailed case studies, project screenshots, technical stack, deployment practices, performance and accessibility discipline, contact routes, CV, and **Jarvis**, the portfolio assistant.
+**V64 Digital â€” Mr Damilare** is a senior web developer in Nigeria. This portfolio presents a production-ready, server-rendered body of work: nine live V64digital service websites, detailed case studies, project screenshots, technical stack, deployment practices, performance and accessibility discipline, contact routes, CV, and **Jarvis**, the portfolio assistant.
 
 **Purpose:** make proof obvious. Visitors can inspect real websites, understand the services behind each site, evaluate senior ownership, open the CV, and contact Mr Damilare in one tap.
 
@@ -52,13 +52,13 @@
 
 ## Profile
 
-- **Name:** V64 Digital — Mr Damilare
+- **Name:** V64 Digital â€” Mr Damilare
 - **Short name:** V64 Digital
 - **Role:** Senior Web Developer
 - **Goal:** build dependable web products that make complex services simple to find, understand, and use.
 - **Pitch:** senior developer building and leading production websites for real businesses; speed, clarity, conversion.
 - **Core skills:** React, TypeScript, Tailwind CSS, Laravel, PostgreSQL, Docker, REST APIs, PHP, SQL.
-- **Education:** Civil Engineering — ND, National Diploma, Osun State College of Technology, Esa-Oke, Osun State, Nigeria.
+- **Education:** Civil Engineering â€” ND, National Diploma, Osun State College of Technology, Esa-Oke, Osun State, Nigeria.
 - **Experience:** nine service websites live; 6+ years building for the web.
 - **Availability:** open to senior web development work, freelance projects, collaborations, Nigeria or remote.
 - **Email:** [info@v64digital.com](mailto:info@v64digital.com)
@@ -103,13 +103,13 @@
 
 ## Social media
 
-- **TikTok:** [https://www.tiktok.com/@V64digital](https://www.tiktok.com/@V64digital)
-- **GitHub:** [https://github.com/V64digital](https://github.com/V64digital) — `@V64digital`
-- **Facebook:** [https://www.facebook.com/v64digital](https://www.facebook.com/v64digital) — `@v64digital`
-- **Telegram:** [https://t.me/v64digital](https://t.me/v64digital) — `@v64digital`
-- **YouTube:** [https://www.youtube.com/@V64digital](https://www.youtube.com/@V64digital) — `@V64digital`
+- **TikTok:** [https://www.tiktok.com/@v64digital0](https://www.tiktok.com/@v64digital0)
+- **GitHub:** [https://github.com/V64digital](https://github.com/V64digital) â€” `@V64digital`
+- **Facebook:** [https://www.facebook.com/v64digital](https://www.facebook.com/v64digital) â€” `@v64digital`
+- **Telegram:** [https://t.me/v64digital](https://t.me/v64digital) â€” `@v64digital`
+- **YouTube:** [https://www.youtube.com/@V64digital](https://www.youtube.com/@V64digital) â€” `@V64digital`
 - **Email:** [info@v64digital.com](mailto:info@v64digital.com)
-- **WhatsApp:** [https://wa.me/2348071038973](https://wa.me/2348071038973) — `+2348071038973`
+- **WhatsApp:** [https://wa.me/2348071038973](https://wa.me/2348071038973) â€” `+2348071038973`
 
 ## Design language
 
@@ -204,18 +204,18 @@ Upload the whole `.output/` directory. If zipping, zip `.output` itself so extra
 
 ```text
 .output/
-├── package.json
-├── server/
-│   ├── index.mjs
-│   └── package.json
-└── public/
-    ├── assets/
-    ├── images/
-    ├── logos/
-    ├── projects/
-    ├── Mr-Damilare-Cv.pdf
-    ├── favicon.ico
-    └── robots.txt
+â”œâ”€â”€ package.json
+â”œâ”€â”€ server/
+â”‚   â”œâ”€â”€ index.mjs
+â”‚   â””â”€â”€ package.json
+â””â”€â”€ public/
+    â”œâ”€â”€ assets/
+    â”œâ”€â”€ images/
+    â”œâ”€â”€ logos/
+    â”œâ”€â”€ projects/
+    â”œâ”€â”€ Mr-Damilare-Cv.pdf
+    â”œâ”€â”€ favicon.ico
+    â””â”€â”€ robots.txt
 ```
 
 ### Hostinger settings
@@ -235,42 +235,42 @@ Restart after upload. Check `/robots.txt` and `/assets/*.css` return HTTP 200. A
 
 ```text
 Portfolio/
-├── PRODUCT.md
-├── AGENTS.md
-├── README.md
-├── index.html
-├── package.json
-├── vite.config.ts
-├── nitro.config.ts
-├── tailwind.config.js
-├── tsconfig.json
-├── vitest.config.ts
-├── scripts/
-│   └── prepare-hostinger.mjs
-├── public/
-│   ├── images/
-│   ├── logos/
-│   ├── projects/
-│   ├── Mr-Damilare-Cv.pdf
-│   └── v64-photo.png
-├── src/
-│   ├── components/
-│   │   ├── site/
-│   │   └── ui/
-│   ├── content/
-│   │   └── portfolio.ts
-│   ├── data/
-│   │   └── jarvisKnowledge.js
-│   ├── lib/
-│   ├── routes/
-│   │   ├── __root.tsx
-│   │   ├── index.tsx
-│   │   └── design-system.tsx
-│   ├── services/
-│   │   └── jarvisApi.js
-│   ├── styles.css
-│   └── test/
-└── .output/
+â”œâ”€â”€ PRODUCT.md
+â”œâ”€â”€ AGENTS.md
+â”œâ”€â”€ README.md
+â”œâ”€â”€ index.html
+â”œâ”€â”€ package.json
+â”œâ”€â”€ vite.config.ts
+â”œâ”€â”€ nitro.config.ts
+â”œâ”€â”€ tailwind.config.js
+â”œâ”€â”€ tsconfig.json
+â”œâ”€â”€ vitest.config.ts
+â”œâ”€â”€ scripts/
+â”‚   â””â”€â”€ prepare-hostinger.mjs
+â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ images/
+â”‚   â”œâ”€â”€ logos/
+â”‚   â”œâ”€â”€ projects/
+â”‚   â”œâ”€â”€ Mr-Damilare-Cv.pdf
+â”‚   â””â”€â”€ v64-photo.png
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ components/
+â”‚   â”‚   â”œâ”€â”€ site/
+â”‚   â”‚   â””â”€â”€ ui/
+â”‚   â”œâ”€â”€ content/
+â”‚   â”‚   â””â”€â”€ portfolio.ts
+â”‚   â”œâ”€â”€ data/
+â”‚   â”‚   â””â”€â”€ jarvisKnowledge.js
+â”‚   â”œâ”€â”€ lib/
+â”‚   â”œâ”€â”€ routes/
+â”‚   â”‚   â”œâ”€â”€ __root.tsx
+â”‚   â”‚   â”œâ”€â”€ index.tsx
+â”‚   â”‚   â””â”€â”€ design-system.tsx
+â”‚   â”œâ”€â”€ services/
+â”‚   â”‚   â””â”€â”€ jarvisApi.js
+â”‚   â”œâ”€â”€ styles.css
+â”‚   â””â”€â”€ test/
+â””â”€â”€ .output/
 ```
 
 ## Contact
@@ -287,3 +287,4 @@ Portfolio/
 ## License
 
 No license file is included. Add a license before publishing open-source reuse terms.
+
